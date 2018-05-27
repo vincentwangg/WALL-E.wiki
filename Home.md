@@ -60,8 +60,8 @@ The directory structure may seem overwhelming at first but unless you are develo
     - Calculating the offset Manually
 - **[[Stereo Rectification|Stereo Rectification]]**
     - Correcting for fisheye distortion
-    - Generating an stereo rectification map
-    - Applying the stereo rectification map to generate a new video
+    - Generating a stereo rectification map
+    - Applying the stereo rectification map to generate new videos
 - **[[3D Mapping]]**
     - Locating the ostracods in each video
     - Matching up the located ostracods
