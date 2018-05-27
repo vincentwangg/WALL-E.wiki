@@ -55,4 +55,19 @@ Its Dangerous to Go Alone Take this:
 
 ![alt text](https://raw.githubusercontent.com/vincentwangg/WALL-E/master/assets/this_took_a_long_time.jpg "Dangerous!!!")
 
+### Tasks:
+- Frame Matching
+    - Calculating the offset Automatically
+    - Calculating the offset Manually
+- Stereo Rectification
+    - Correcting for fisheye distortion
+    - Generating an stereo rectification map
+    - Applying the stereo rectification map to generate a new video
+- 3D Mapping
+    - Locating the ostracods in each video
+    - Matching up the located ostracods
+    - Generating a 3D blender model
+- Video Editing
+    - Creating a video clip
+    - Pseudo stereo rectification through cropping
 
