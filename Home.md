@@ -62,11 +62,11 @@ The directory structure may seem overwhelming at first but unless you are develo
     - Correcting for fisheye distortion
     - Generating an stereo rectification map
     - Applying the stereo rectification map to generate a new video
-- [3D Mapping](3D Mapping)
+- [[3D Mapping]]
     - Locating the ostracods in each video
     - Matching up the located ostracods
     - Generating a 3D blender model
-- [Video Editing](Video Editing)
+- [[Video Editing]]
     - Creating a video clip
     - Pseudo stereo rectification through cropping
 
