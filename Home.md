@@ -51,7 +51,6 @@ The directory structure may seem overwhelming at first but unless you are develo
 - **mapping_3d/blender_pulse_mapper.py:** This script reads from the text file generated in pipeline 2 and creates a blender model. Note that this script is meant to be ran in blenders own python interpreter. It will not work in vanilla python 2.7/3.5!
 
 ### What if I Want to Analyze the Videos at Each Step in the Process?
-Its Dangerous to Go Alone Take this:
 
 ![alt text](https://raw.githubusercontent.com/vincentwangg/WALL-E/master/assets/this_took_a_long_time.jpg "Dangerous!!!")
 
