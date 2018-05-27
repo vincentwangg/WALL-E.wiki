@@ -46,8 +46,8 @@ This code uses Python 2.7 and 3.5 with OpenCV and Blender to analyze footage tak
 ## What You Need to Pay Attention To:
 The directory structure may seem overwhelming at first but unless you are developing the code (improving/adding new features) there are actually very few things you need to worry about. For the most part everything is done in 3 scripts:
 
-- **pipeline1:** This Pipeline handles video correction. Pass it a video with a checkerboard at the beginning and it will frame match(sync the left and right video feeds), correct for fisheye and stereo rectify both videos so common feature line up on the same y coordinate. After running this script it will generate two new videos that you can pass to pipeline2 for further processing.
-- **pipeline2:** This pipeline takes in two corrected videos, matches up the ostracods in each video and generates a text file using attributes such as brightness, 3D coordinates, and radius. The text file can be turned into a blender model by using blender_pusle_mapper.py
+- **pipeline1:** This Pipeline handles video correction. Pass it a video with a checkerboard at the beginning and it will frame match(sync the left and right video feeds), correct for fisheye and stereo rectify both videos so common feature line up on the same y coordinate. After running this script it will generate two new videos that you can pass to pipeline2 for further processing. This can be ran by either CLI or GUI.
+- **pipeline2:** This pipeline takes in two corrected videos, matches up the ostracods in each video and generates a text file using attributes such as brightness, 3D coordinates, and radius. The text file can be turned into a blender model by using blender_pulse_mapper.py
 - **mapping_3d/blender_pulse_mapper.py:** This script reads from the text file generated in pipeline 2 and creates a blender model. Note that this script is meant to be ran in blenders own python interpreter. It will not work in vanilla python 2.7/3.5!
 
 ### What if I Want to Analyze the Videos at Each Step in the Process?
