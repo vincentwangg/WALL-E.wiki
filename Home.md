@@ -55,7 +55,7 @@ The directory structure may seem overwhelming at first but unless you are develo
 ![alt text](https://raw.githubusercontent.com/vincentwangg/WALL-E/master/assets/this_took_a_long_time.jpg "Dangerous!!!")
 
 ### Tasks:
-- Frame Matching
+- Frame Matching (Frame Matching)
     - Calculating the offset Automatically
     - Calculating the offset Manually
 - Stereo Rectification
