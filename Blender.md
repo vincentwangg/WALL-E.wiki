@@ -1,4 +1,3 @@
-# Blender
 Note: All commands are assumed to be run from the directory: `~/WALL-E/wall-e/mapping_3d`
 
 ## Installing Blender
@@ -10,7 +9,7 @@ Blender can be downloaded at the original website: `https://www.blender.org/down
 
 ## Ensure Ostracod Data File Exists
 Before running Blender, make sure a file of ostracod data exists. At the end of pipeline2.py, there should have been a file generated at the following path by default:
- `~/WALL-E/wall-e/mapping_3d/frame_pulse_data.txt`.
+* `~/WALL-E/wall-e/mapping_3d/frame_pulse_data.txt`.
 
 ## Running Blender
 Run the following command to start Blender:
