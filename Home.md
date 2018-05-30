@@ -15,7 +15,7 @@ This code uses Python 2.7 and 3.5 with OpenCV and Blender to analyze footage tak
 ## Directory Structure
     .
     ├── assets            # Logos and such, ignore
-    ├── images            # A place to store images 
+    ├── images            # A place to store images
     ├── sr_maps           # A place to store different stereo rectification maps
     ├── videos            # A place for to store videos locally
     ├── wall-e            # All of our source code is in here
@@ -26,7 +26,7 @@ This code uses Python 2.7 and 3.5 with OpenCV and Blender to analyze footage tak
     ├── ...
     ├── wall-e      # Source Code
     │   ├── config                  # Handles the setup of key codes for the openCV waitKey() function
-    │   ├── frame_matching          # Handles syncing of frames 
+    │   ├── frame_matching          # Handles syncing of frames
     │   ├── gui                     # gui code
     │   ├── mapping_3d              # Takes matched ostracods and calculates attributes in the real world
     │   ├── ostracod_detection      # Handles locating and matching of ostracods between left and right videos
@@ -37,8 +37,8 @@ This code uses Python 2.7 and 3.5 with OpenCV and Blender to analyze footage tak
     │   └── utils_general           # This directory has tools that are used by other scripts in the code base
     │   __init__.py             # Empty file that turns the dir into a module
     │   definitions.py          # Contains global path variables
-    │   pipeline1.py            # CLI script that handles frame matching 
-    │                           # and stereo rectification all in one step 
+    │   pipeline1.py            # CLI script that handles frame matching
+    │                           # and stereo rectification all in one step
     │   pipeline1_gui.py        # GUI version of pipeline1
     │   pipeline2.py            # CLI script that handles ostracod detection, matching, and mapping
     └── ...
@@ -69,4 +69,5 @@ The directory structure may seem overwhelming at first but unless you are develo
 - **[[Video Editing]]**
     - Creating a video clip
     - Pseudo stereo rectification through cropping
-
+- **[[Blender]]**
+    - Using ostracod data to generate a 3D model
