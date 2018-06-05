@@ -2,6 +2,7 @@ Note: All commands are assumed to be run from the directory: `~/WALL-E/wall-e/ma
 
 ## Installing Blender
 Blender can be downloaded at the original website: `https://www.blender.org/download/`
+debian: `sudo apt-get install blender`
 
 ### Useful Info
 * The version of Blender used during WALL-E development was **2.79b**.
