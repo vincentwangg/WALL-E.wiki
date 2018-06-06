@@ -9,7 +9,7 @@ Pipeline 1 can either be ran through a **GUI** or through a **CLI**. In this pag
 
 ## Before Running Pipeline 1 you must:
 - Download openCV
-- Convert the input videos to mkv
+- [[Convert the input videos to mkv|Video Conversion]]
 - Make that you have left and right calibration videos that contain a checkerboard
 
 ## CLI Version
