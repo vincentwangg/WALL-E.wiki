@@ -1,4 +1,4 @@
-Note: All commands are assumed to be run from the directory: `~/WALL-E/wall-e/mapping_3d`
+**Note:** All commands are assumed to be run from the directory: `~/WALL-E/wall-e/mapping_3d`
 
 ## Installing Blender
 **OSX:** Blender can be downloaded at the original website: `https://www.blender.org/download/`
