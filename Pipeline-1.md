@@ -21,5 +21,8 @@ or
 To run the gui version simply run the pipeline1_gui.py without any arguments.  
 `python pipeline1_gui.py`
 
+## Output 
+Pipeline1 should output two new videos with the format  
+`leftvid_stereo_rectified.mkv`
 
 
