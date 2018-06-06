@@ -25,6 +25,6 @@ To run the gui version simply run the pipeline1_gui.py without any arguments.
 Pipeline1 should output two new videos with the format  
 `leftvid_stereo_rectified.mkv` and `rightvid_stereo_rectified.mkv`
 
-Next Step is [[Pipeline 2|Pipeline 2]]
+### Next Step is [[Pipeline 2|Pipeline 2]]
 
 
