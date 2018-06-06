@@ -58,7 +58,7 @@ Example: `PYTHONPATH=. python utils_general/video_clip_generator.py left_file_na
 - **[[pipeline2|Pipeline 2]]:** This pipeline takes in two corrected videos, matches up the ostracods in each video and generates a text file using attributes such as brightness, 3D coordinates, and radius. The text file can be turned into a blender model by using blender_pulse_mapper.py
 - **[[mapping_3d/blender_pulse_mapper.py|Blender]]:** This script reads from the text file generated in pipeline 2 and creates a blender model. Note that this script is meant to be ran in blenders own python interpreter. It will not work in vanilla python 2.7/3.5!
 
-### What if I Want to Analyze the Videos at Each Step in the Process?
+## What if I Want to Analyze the Videos at Each Step in the Process?
 
 ![alt text](https://raw.githubusercontent.com/vincentwangg/WALL-E/master/assets/this_took_a_long_time.jpg "Dangerous!!!")
 
