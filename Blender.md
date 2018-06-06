@@ -20,10 +20,6 @@ Run the following command to start Blender:
 To run Blender with a data file not in the default location, run any of the following:  
 `blender --python blender_pulse_mapper.py -- -f /path/to/data/file`
 
-### Linux Only
-If you are on a linux OS you may be able to run a script in the top_level of the `wall-e` directory that will use the subprocess  module to execute `blender --python blender_pulse_mapper.py` for you.  
-Run it with the following command: `python blender_script.py`
-
 After running Blender, if the file contains a lot of data, it might take a few minutes for Blender to register all of the data. Ideally the clips should be around 30 seconds. To show progress, there will be a percentage indicator in the console after script startup.
 
 ## Using Blender
