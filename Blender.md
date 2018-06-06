@@ -1,11 +1,12 @@
 Note: All commands are assumed to be run from the directory: `~/WALL-E/wall-e/mapping_3d`
 
 ## Installing Blender
-Blender can be downloaded at the original website: `https://www.blender.org/download/`
-debian: `sudo apt-get install blender`
+**OSX:** Blender can be downloaded at the original website: `https://www.blender.org/download/`
+
+**debian:** `sudo apt-get install blender`
 
 ### Useful Info
-* The version of Blender used during WALL-E development was **2.79b**.
+* The version of Blender used during WALL-E development was **2.79b** and **2.76**. Other versions may or may not work.
 * Blender uses its own version of Python 3.
 
 ## Ensure Ostracod Data File Exists
