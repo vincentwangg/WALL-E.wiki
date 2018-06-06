@@ -1,7 +1,7 @@
 # WALL-E Code Base
 ###  Introduction
-This code was developed by the 2018 WALL-E Capstone group!
-Team Members: **Franklin Tang**, **Karli Yokotake**, **Veena Chandran**, **Karthik Kribakaran**, **Vincent Wang**, **Wesley Peery**
+This code was developed by the 2018 WALL-E Capstone group!  
+Team Members: **Franklin Tang**, **Karli Yokotake**, **Veena Chandran**, **Karthik Kribakaran**, **Vincent Wang**, **Wesley Peery**  
 Special Thanks: **Todd Oakley**, **Yoga Isukapalli**, **Caio Motta**
 
 #### Overview
