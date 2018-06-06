@@ -6,4 +6,10 @@ Pipeline 2 performs the following actions:
 
 ## Before Running Pipeline 2:
 - Make sure to pass the left and right videos through [[Pipeline 1|Pipeline 1]]
-- If Pipeline 1 does not offer good enough results you can edit the videos yourself: [[Video Editing|Video Editing]]
+- If Pipeline 1 does not offer good enough results you can edit the videos yourself. See [[Video Editing|Video Editing]].
+
+## Running Pipeline 2
+
+## Output
+
+### Next Step: [[Blender|Blender]]
