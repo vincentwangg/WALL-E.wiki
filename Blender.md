@@ -17,11 +17,11 @@ Before running Blender, make sure a file of ostracod data exists. At the end of 
 Run the following command to start Blender:
 `blender --python blender_pulse_mapper.py`
 
-To run Blender with a data file not in the default location, run any of the following:
-* `blender --python blender_pulse_mapper.py -- -f /path/to/data/file`
-* `blender --python blender_pulse_mapper.py -- --points_filename /path/to/data/file`
+To run Blender with a data file not in the default location, run any of the following:  
+`blender --python blender_pulse_mapper.py -- -f /path/to/data/file`
 
-After running Blender, if the file contains a lot of data, it might take a few minutes for Blender to register all of the data. To show progress, there will be a percentage indicator in the console after script startup.
+
+After running Blender, if the file contains a lot of data, it might take a few minutes for Blender to register all of the data. Ideally the clips should be around 30 seconds. To show progress, there will be a percentage indicator in the console after script startup.
 
 ## Using Blender
 [[/images/blender_screenshot.png|Blender Screenshot]]
