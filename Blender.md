@@ -27,3 +27,9 @@ After running Blender, if the file contains a lot of data, it might take a few m
 * To go through the ostracod simulation, press play where it's circled in the screenshot.
 * To adjust the frame range for the simulation (ostracod pulse data files are usually in 30 fps format), adjust the range where it's circled in the screenshot.
 * Feel free to scroll the camera around to view the simulation. Ostracod coordinates are required to have positive Z values, so adjust the camera correspondingly.
+
+### Some Things We Hope to Add:
+- How to adjust clipping distance (view distance)
+- How to rotate around an ostracod
+- How to view from the perspective of the camera
+- How to use animate and `utils_general/blender_saver.py` to record a video
