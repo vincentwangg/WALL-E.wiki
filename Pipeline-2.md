@@ -20,7 +20,8 @@ Non Temporal Matching:
 
 If you are running this sequentially after pipeline1 the sr_map should be a file called `sr_map.yml` in the same directory as pipeline 1 and 2.
 
-If you are cropping the videos yourself and **not** using an sr_map run the command as:  `python pipeline2.py left_video_stereo_rectified right_video_stereo_rectified baseline`.
+If you are cropping the videos yourself and **not** using an sr_map run the command as:  
+`python pipeline2.py left_video_stereo_rectified right_video_stereo_rectified baseline`.
 
 ## Output
 This script will output a text file named `frame_pulse_data.txt` in the `wall-e/mapping_3d` directory
