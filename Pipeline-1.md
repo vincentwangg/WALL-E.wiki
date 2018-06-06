@@ -1,4 +1,3 @@
-# Pipeline 1
 ## Tasks
 Pipeline1 performs the following actions:
 - frame matching 
