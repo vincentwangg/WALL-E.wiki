@@ -37,10 +37,13 @@ This code uses Python 2.7 and 3.5 with OpenCV and Blender to analyze footage tak
     │   └── utils_general           # This directory has tools that are used by other scripts in the code base
     │   __init__.py             # Empty file that turns the dir into a module
     │   definitions.py          # Contains global path variables
+    │   demo.py                 # script that walks through pipeline 2 on a single frame
     │   pipeline1.py            # CLI script that handles frame matching
     │                           # and stereo rectification all in one step
+    │   blender_script.py       # a python script that starts blender on Linux
     │   pipeline1_gui.py        # GUI version of pipeline1
     │   pipeline2.py            # CLI script that handles ostracod detection, matching, and mapping
+    │   pipeline2_old.py        # Similar to pipeline2.py but it does not take into account temporal data
     └── ...
 
 ## What You Need to Pay Attention To:
