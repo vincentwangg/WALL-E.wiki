@@ -4,7 +4,7 @@ Pipeline1 performs the following actions:
 - stereo rectification
 - stereo rectifying an entire video
 
-Pipeline 1 can either be ran through a **GUI** or through a **CLI**. In this page we will go over both versions.
+Pipeline 1 can either be ran through a **GUI** or through a **CLI**. In this page we will go over both versions but the **GUI is highly recommended**.
 
 ## Before Running Pipeline 1 you must:
 - [[Convert the input videos to mkv|Video Conversion]]
