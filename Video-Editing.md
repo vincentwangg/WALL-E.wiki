@@ -17,11 +17,12 @@ This will output two new videos with `_clip_startframe_endframe.mkv` at the end 
 If there is not a checkerboard calibration video at your disposal you can crop the video to pseudo stereo rectify the videos. This cropping script takes in a crop value and crops the top of the left video and the bottom of the right video.
 
 **Before:**
-[[/images/left_image.png|Left Before]]
-[[/images/right_image.png|Right Before]]
+
+<img src="https://raw.githubusercontent.com/vincentwangg/WALL-E/master/images/left_image.png" width="425"/> <img src="https://raw.githubusercontent.com/vincentwangg/WALL-E/master/images/right_image.png" width="425"/> 
 
 **After applying a crop value of 40:** 
-[[/images/cropped_left_image.png|Left After]] [[/images/cropped_right_image.png|Right After]]
+
+<img src="https://raw.githubusercontent.com/vincentwangg/WALL-E/master/images/cropped_left_image.png" width="425"/> <img src="https://raw.githubusercontent.com/vincentwangg/WALL-E/master/images/cropped_right_image.png" width="425"/> 
 
 #### To Run:
 Run this command while in the `wall-e` directory.
