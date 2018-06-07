@@ -1,4 +1,4 @@
-#Table of Contents
+# Table of Contents
 - [Making a Video Clip](#making-a-video-clip)
 - [Cropping a Video](#cropping-a-video)
 
