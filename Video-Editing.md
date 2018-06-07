@@ -14,3 +14,14 @@ Run this command while in the `wall-e` directory.
 This will output two new videos with `_clip_startframe_endframe.mkv` at the end of the original file name.
 
 ## Cropping a video
+If there is not a checkerboard calibration video at your disposal you can crop the video to pseudo stereo rectify the videos. This cropping script takes in a crop value and crops the top of the left video and the bottom of the right video.
+
+**Before:**
+**After:**
+
+#### To Run:
+Run this command while in the `wall-e` directory.
+`PYTHONPATH=. python utils_general/video_clip_generator.py left_vid right_vid cropvalue`
+#### Output:
+This will output two new videos with `_cropped.mkv` at the end of the original file name.
+
