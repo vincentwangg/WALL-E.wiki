@@ -22,7 +22,7 @@ If there is not a checkerboard calibration video at your disposal you can crop t
 
 **After applying a crop value of 40:** 
 
-<img src="https://raw.githubusercontent.com/vincentwangg/WALL-E/master/images/cropped_left_image.png" width="40"/> <img src="https://raw.githubusercontent.com/vincentwangg/WALL-E/master/images/cropped_right_image.png" width="400"/> 
+<img src="https://raw.githubusercontent.com/vincentwangg/WALL-E/master/images/cropped_left_image.png" width="400"/> <img src="https://raw.githubusercontent.com/vincentwangg/WALL-E/master/images/cropped_right_image.png" width="400"/> 
 
 #### To Run:
 Run this command while in the `wall-e` directory.
